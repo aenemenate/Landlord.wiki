@@ -13,10 +13,10 @@ Will Include:
 * Improved monster ai 
 * Water physics
 * True swimming
-* Improved crafting options
-* Improved building options
-* Slightly improved interface (namely world generation and creature/item info display)
 * Travelling merchants who are attracted to campfires during the day and may stay there for the night
-* General balancing of skills and attributes
 * A calendar
 * An improved day/night cycle.
+* Improved crafting options
+* Improved building options
+* General balancing of skills and attributes
+* Slightly improved interface (namely world generation and creature/item info display)
