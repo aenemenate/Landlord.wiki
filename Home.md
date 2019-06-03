@@ -4,4 +4,6 @@ Landlord is essentially a simulation running on a space consistent of 5x5 world 
 
 Additionally, besides combat, your character can purchase land, build buildings, craft objects, and interact with a meager selection of special blocks. 
 
-Planned content for the upcoming release (0.1-0 is the addition of ranged combat (including throwing), overworld creatures, improved monster ai including faction allegiances, water physics, true swimming, improved crafting options, improved building options, slightly improved interface (namely world generation and creature/item info display), travelling merchants which are attracted to campfires during the day and may stay there for the night, a calendar, and an improved day/night cycle.
+## Upcoming Content
+Next release: 0.0-1 
+Will Include: Ranged combat (including throwing), overworld creatures, improved monster ai including faction allegiances, water physics, true swimming, improved crafting options, improved building options, slightly improved interface (namely world generation and creature/item info display), travelling merchants which are attracted to campfires during the day and may stay there for the night, a calendar, and an improved day/night cycle.
