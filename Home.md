@@ -10,12 +10,14 @@ Next release: 0.1-1
 Will Include: 
 * Ranged combat (includes throwing)
 * Overworld creatures
+* Overworld plants
 * Improved monster ai 
 * Water physics
 * True swimming
 * Travelling merchants who are attracted to campfires during the day and may stay there for the night
 * A calendar
 * An improved day/night cycle.
+* Farming, cooking, and alchemy
 * Improved crafting options
 * Improved building options
 * General balancing of skills and attributes
