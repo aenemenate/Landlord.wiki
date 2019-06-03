@@ -7,4 +7,15 @@ Additionally, besides combat, your character can purchase land, build buildings,
 ## Upcoming Content
 Next release: 0.0-1 
 
-Will Include: Ranged combat (including throwing), overworld creatures, improved monster ai including faction allegiances, water physics, true swimming, improved crafting options, improved building options, slightly improved interface (namely world generation and creature/item info display), travelling merchants which are attracted to campfires during the day and may stay there for the night, a calendar, and an improved day/night cycle.
+Will Include: 
+* Ranged combat (includes throwing)
+* Overworld creatures
+* Improved monster ai 
+* Water physics
+* True swimming
+* Improved crafting options
+* Improved building options
+* Slightly improved interface (namely world generation and creature/item info display)
+* Travelling merchants who are attracted to campfires during the day and may stay there for the night
+* A calendar
+* An improved day/night cycle.
