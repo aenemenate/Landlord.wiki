@@ -10,6 +10,4 @@ To store the creatures, we have a `List<Creature> creatures`. This list is itera
 
 There is a DijkstraMap object that the AI uses for navigation. This can be safely ignored unless you want to use it for another function.
 
-Lastly, there is an `int currentFloor` which denotes what the current floor is. A value -1 == the overworld level, 0 == floor 1 of the dungeon, etc.
-
-There is lastly one value loading which is used to access the map info if the player is trying to save/load while in a dungeon. Because the map info is accessed differently depending on whether the player is in the dungeon or not, this value is set to true and checked upon data access to see which data the receiver wants. (`if (loading == true)`, will always return overworld data when MapTile is accessed via an index in any capacity.
+There is an `int currentFloor` which denotes what the current floor is. A value -1 == the overworld level, 0 == floor 1 of the dungeon, etc. This is necessary because the worldMap will return overworld data only if loading and inDungeon are set to false. If true, then instead of returning the creatures, blocks, or tiles on the overworld, the overworld will return dungeon data for the correct floor instead. If you wish to call for the overworld data while in the dungeon then set indungeon or loading to false.
