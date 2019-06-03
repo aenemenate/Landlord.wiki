@@ -5,7 +5,7 @@ Landlord is essentially a simulation running on a space consistent of 5x5 [MapTi
 Additionally, besides combat, your character can purchase land, build buildings, craft objects, and interact with a meager selection of special blocks. 
 
 ## Upcoming Content
-Next release: 0.1-1 
+Next (first) stable release: 0.1-1 
 
 Will Include: 
 * Ranged combat (includes throwing)
