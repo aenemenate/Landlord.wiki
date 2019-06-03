@@ -1,0 +1,7 @@
+Welcome to the Landlord-Master wiki!
+
+Landlord is essentially a simulation running on a space consistent of 5x5 world tiles, each of which contains a space 100mx100m. That space is modelled as an array of blocks 1mx1m. Some of the world tiles will have dungeons, which contain monsters and items, and go down to a certain depth. The dungeons get progressively more challenging as your level increases. The mountains and lakes of the overworld are modelled via simplex noise. Forest growth is modelled naturally and rivers are run via an a* using height as a cost.
+
+Additionally, besides combat, your character can purchase land, build buildings, craft objects, and interact with a meager selection of special blocks. 
+
+Planned content for the upcoming release (0.1-0 is the addition of ranged combat (including throwing), overworld creatures, improved monster ai including faction allegiances, water physics, true swimming, improved crafting options, improved building options, slightly improved interface (namely world generation and creature/item info display), travelling merchants which are attracted to campfires during the day and may stay there for the night, a calendar, and an improved day/night cycle.
