@@ -20,6 +20,6 @@ There are a few important functions to note upon and many various checks which a
 
 The MapTile calls `DetermineCost()` when it is first created. This function sets its cost to the proper value. This value should be set along with other FINANCIAL VALUES once every FINANCIAL PERIOD. (not implemented)
 
-`DrawCell(int x, int y)` draws the cell at (x, y). This is a complicated function not worth delving into. Remember that to draw what is at that position, we must first figure out where on the screen that position should be displayed.
+`DrawCell(int x, int y)` draws the cell at (x, y). This is a complicated function not worth delving into here. Remember that to draw what is at that position, we must first figure out where on the screen that position should be displayed. Then which block is to be displayed, and if it's a cell on the overworld then what its height is (tile colors are made brighter/darker depending on height)
 
 The rest of the functions are checks and gets which make it easier to work with the map's data.
