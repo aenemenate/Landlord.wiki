@@ -15,3 +15,10 @@ Will Include:
 * Cooking                                    -
 * Nutrition mechanics                        /
 * Slightly improved interface                -
+
+Following 0.07-1
+* Ranged Combat
+* Improved monster ai
+* Day/Night cycle
+* Calendar
+* Travelling Merchants
