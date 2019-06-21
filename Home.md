@@ -11,9 +11,9 @@ Next (first) stable release: 0.06-1
 
 Will Include: 
 * Overworld creatures                        /
-* Overworld plants                           /
+* Overworld plants                           |
 * Cooking                                    -
-* Nutrition mechanics                        /
+* Nutrition mechanics                        |
 * Slightly improved interface                -
 
 Following 0.07-1
