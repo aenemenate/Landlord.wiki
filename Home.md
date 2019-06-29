@@ -13,14 +13,14 @@ Will Include:
 * Improved dungeon item spawns               -
 * Ranged Combat                              |
 * Craft arrows                               -
-======
+------
 Planned 0.07-1
 * Overworld creatures (predators)
 * Campfire/Furnace
 * Add metals to world
 * Improved combat
 * Basic NPCs (merchant with shop)
-======
+------
 Planned 0.08-1
 * Swimming / Acrobatics
 * Day/Night and calendar
@@ -28,17 +28,17 @@ Planned 0.08-1
 * New FOV algorithm
 * New monster(s)
 * New dungeon(s)
-======
+------
 Planned 0.09-1
 * Sync NPC schedule to calendar
 * Player can form party
 * Party commands
 * Sync overworld
 * Improved factions
-======
+------
 Planned 0.1-1
 * Improve character sheet with npc interactions
 * Add mayoral desk item
 * NPCs incorporate into town population
 * Content
-======
+------
