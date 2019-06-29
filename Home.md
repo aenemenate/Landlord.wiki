@@ -1,4 +1,10 @@
-Landlord is essentially a simulation running on a space consistent of 5x5 [MapTiles](https://github.com/aenemenate/Landlord-Master/wiki/MapTile.cs), each of which contains a space 100mx100m. That space is modelled as an array of blocks 1mx1m. Some of the world tiles will have dungeons, which contain monsters and items, and go down to a certain depth. The dungeons get progressively more challenging as your level increases. The mountains and lakes of the overworld are modelled via simplex noise. Forest growth is modelled naturally and rivers are run via an a* using height as a cost. Plants now are placed randomly, then have a growth algorithm applied. Some like to grow in different areas, and grow over the course of your gameplay.
+Landlord is essentially a simulation running on an 4x4 array filled with [MapTiles](https://github.com/aenemenate/Landlord-Master/wiki/MapTile.cs), each of which contains a space 100mx100m. That space is modelled as an array of blocks 1mx1m. 
+
+The mountains and lakes of the overworld are modelled via simplex noise. Forest growth is modelled naturally and rivers are run via an a* using height as a cost. Plants are placed randomly, then have a growth algorithm applied. Some like to grow in different areas, and grow over the course of your gameplay.
+
+Some of the map tiles will have dungeons, which contain monsters and items, and go down to a certain depth. Planned to be included there are bosses and traps. As well, the dungeons will get progressively more challenging as your level increases.
+
+In the future, I would like to include npcs, party combat, and town building elements. These are currently in the works to be implemented in a bare-bones form by version 0.10-1.
 
 ## Upcoming Content
 Next (first) stable release: 0.06-1
