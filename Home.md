@@ -25,6 +25,7 @@ Planned 0.08-1
 * Swimming / Acrobatics
 * Day/Night and calendar
 * Light mechanics
+* New FOV algorithm
 * New monster(s)
 * New dungeon(s)
 
@@ -37,5 +38,6 @@ Planned 0.09-1
 
 Planned 0.1-1
 * Improve character sheet with npc interactions
+* Add mayoral desk item
 * NPCs incorporate into town population
 * Content
