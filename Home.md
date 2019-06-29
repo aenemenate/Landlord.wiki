@@ -27,19 +27,17 @@ Planned 0.08-1
 * Day/Night and calendar
 * Light mechanics
 * New FOV algorithm
-* New monster(s)
-* New dungeon(s)
+* Sync overworld
 ------
 Planned 0.09-1
-* Sync NPC schedule to calendar
+* NPC Allies
 * Player can form party
 * Party commands
-* Sync overworld
+* Improve character sheet with npc interactions
+* Sync NPC schedule to calendar
 * Improved factions
 ------
 Planned 0.1-1
-* Improve character sheet with npc interactions
 * Add mayoral desk item
-* NPCs incorporate into town population
-* Content
+* Town building mechanics (to be disclosed)
 ------
