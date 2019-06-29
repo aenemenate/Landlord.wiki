@@ -11,7 +11,7 @@ Will Include:
 * Nutrition mechanics                        |
 * Slightly improved interface                /
 * Improved dungeon item spawns               -
-* Ranged Combat                              /
+* Ranged Combat                              |
 * Craft arrows                               -
 
 Planned 0.07-1
