@@ -10,19 +10,20 @@ Will Include:
 * Overworld plants                           |
 * Nutrition mechanics                        |
 * Slightly improved interface                /
-* Improved dungeon item spawns               -
+* Improved dungeon item spawns               |
 * Ranged Combat                              |
-* Craft arrows                               -
+* Blood Splatters                            -
+* Locked Doors                               -
 ------
 Planned 0.07-1
 * Overworld creatures (predators)
-* Campfire/Furnace
+* Swimming / Acrobatics
 * Add metals to world
-* Improved combat
+* Campfire/Furnace
 * Basic NPCs (merchant with shop)
+* Improved dungeons
 ------
 Planned 0.08-1
-* Swimming / Acrobatics
 * Day/Night and calendar
 * Light mechanics
 * New FOV algorithm
