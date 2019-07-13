@@ -19,7 +19,7 @@ Will Include:
 * Improved dungeon item spawns               |
 * Ranged Combat                              |
 * Blood Splatters                            -
-* Locked Doors                               -
+* Improved AI                                -
 ------
 Planned 0.07-1
 * Overworld creatures (predators)
