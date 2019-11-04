@@ -15,7 +15,7 @@ Will Include:
 * Overworld creatures (prey only)            |
 * Overworld plants                           |
 * Nutrition mechanics                        |
-* Slightly improved interface                |
+* Improved interface                         |
 * Improved dungeon item spawns               |
 * Ranged Combat                              |
 * Coal                                       |
@@ -28,6 +28,7 @@ Will Include:
 Planned 0.07-1
 * Overworld creatures (predators)
 * Swimming / Acrobatics
+* Water mechanics
 * Add metals to world
 * Campfire/Furnace
 * Basic NPCs (merchant with shop)
@@ -37,9 +38,10 @@ Planned 0.08-1
 * Calendar
 * New FOV algorithm
 * Sync overworld
+* True-ish NPCs
+* Implement factions
 ------
 Planned 0.09-1
-* NPC Allies
 * Player can form party
 * Party commands
 * Improve character sheet with npc interactions
