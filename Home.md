@@ -15,11 +15,15 @@ Will Include:
 * Overworld creatures (prey only)            |
 * Overworld plants                           |
 * Nutrition mechanics                        |
-* Slightly improved interface                /
+* Slightly improved interface                |
 * Improved dungeon item spawns               |
 * Ranged Combat                              |
+* Coal                                       |
+* Improved progression                       |
 * Blood Splatters                            -
-* Improved AI                                -
+* Sticks/Torches                             -
+* Light mechanics                            -
+* Day/Night                                  -
 ------
 Planned 0.07-1
 * Overworld creatures (predators)
@@ -30,8 +34,7 @@ Planned 0.07-1
 * Improved dungeons
 ------
 Planned 0.08-1
-* Day/Night and calendar
-* Light mechanics
+* Calendar
 * New FOV algorithm
 * Sync overworld
 ------
