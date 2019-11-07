@@ -20,7 +20,7 @@ Will Include:
 * Ranged Combat                              |
 * Coal                                       |
 * Improved progression                       |
-* Blood Splatters                            -
+* Blood Splatters                            |
 * Sticks/Torches                             -
 * Light mechanics                            -
 * Day/Night                                  -
