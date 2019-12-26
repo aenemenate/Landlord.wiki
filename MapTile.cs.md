@@ -4,7 +4,7 @@
 
 A map tile is a 100x100 "chunk" of the world map. It stores some basic properties, such as whether it is owned by the player, what its cost is, how much buildable space it contains, and whether or not it has a dungeon and where that potential dungeon's entrance is.
 
-To store the block and floor tile properties, there are two maps: `Block[] map` && `Tile[] floor`. These two maps are one dimensional, and are accessed via the expression (`x*width + y`). There is also a `Block[] memoryMap` for the player.
+To store the block and floor tile properties, there are two maps: `Block[] map` && `Tile[] floor`. These two maps are one dimensional, and are accessed via the expression (`x*width + y`).
 
 There are many ways to access this data. You can call `WorldMap[wx, wy][x, y]` for block data in MapTile (wx, wy) at (x, y). You can call `WorldMap[wx, wy].Blocks[x*width+y]` or `WorldMap[wx, wy].Floor[x*width+y]`. Calling this for a block will return an abstract Block object which you can cast into something else if necessary.
 
