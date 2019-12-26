@@ -4,10 +4,10 @@ The mountains and lakes of the overworld are generated with simplex noise. Fores
 
 Some of the map tiles will have dungeons, which contain monsters and items, and go down to a certain depth. Planned to be included there are bosses and traps. As well, the dungeons will get progressively more challenging as your level increases.
 
-In the future, I would like to include npcs, party combat, and town building elements. These are currently in the works to be implemented in a bare-bones form by version 0.10-1.
+In the future, I would like to include npcs, party combat, and town building elements. These are currently in the works to be implemented in a bare-bones form by version 0.10-a.
 
 ## Upcoming Content
-Next (first) stable release: 0.06-1
+Next (first) stable release: 0.06-a
 
 '/' - in progress | '|' - finished | '-' - not started
 
@@ -21,36 +21,34 @@ Will Include:
 * Coal                                       |
 * Improved progression                       |
 * Blood Splatters                            |
-* Sticks/Torches                             -
-* Light mechanics                            -
-* Day/Night                                  -
+* Sticks/Torches                             /
+* Light mechanics                            /
+* Day/Night                                  /
 ------
-Planned 0.07-1
+Planned 0.07-a
 * Overworld creatures (predators)
 * Swimming / Acrobatics
 * Water mechanics
 * Add metals to world
 * Campfire/Furnace
 * Basic NPCs (merchant with shop)
+* more dungeon generation algorithms
 * Improved dungeons:
     - lockpicking (chests, doors)
     - more interactions with items and blocks
 ------
-Planned 0.08-1
+Planned 0.08-a
 * Calendar
-* New FOV algorithm
 * Sync overworld
 * True-ish NPCs
-* Implement factions
 ------
-Planned 0.09-1
+Planned 0.09-a
 * Player can form party
 * Party commands
 * Improve character sheet with npc interactions
 * Sync NPC schedule to calendar
-* Improved factions
 ------
-Planned 0.1-1
+Planned 0.1-a
 * Add mayoral desk item
 * Town building mechanics (to be disclosed)
 ------
