@@ -7,37 +7,28 @@ Some of the map tiles will have dungeons, which contain monsters and items, and 
 In the future, I would like to include npcs, party combat, and town building elements. These are currently in the works to be implemented in a bare-bones form by version 0.10-a.
 
 ## Upcoming Content
-Next (first) stable release: 0.06-a
+Next stable release: 0.07-a
 
 '/' - in progress | '|' - finished | '-' - not started
-
 Will Include: 
-* Overworld creatures (prey only)            |
-* Overworld plants                           |
-* Nutrition mechanics                        |
-* Improved interface                         |
-* Improved dungeon item spawns               |
-* Ranged Combat                              |
-* Coal                                       |
-* Improved progression                       |
-* Blood Splatters                            |
-* Sticks/Torches                             /
-* Light mechanics                            /
-* Day/Night                                  /
-------
-Planned 0.07-a
-* Overworld creatures (predators)
-* Swimming / Acrobatics
-* Water mechanics
-* Add metals to world
-* Campfire/Furnace
-* Basic NPCs (merchant with shop)
-* more dungeon generation algorithms
-* Improved dungeons:
-    - lockpicking (chests, doors)
-    - more interactions with items and blocks
+* Item durability                                -
+* Overworld creatures (predators)                -
+* Add metals to world                            -
+* Campfire/Furnace                               -
+* Smithing                                       -
+* Improved crafting                              -
+* Basic NPCs (merchant with shop)                -
+* More dungeon generation algorithms             -
+* Improved dungeons:                             -
+    - lockpicking (chests, doors)                -
+    - more interactions with items and blocks    -
 ------
 Planned 0.08-a
+* Skills
+* Perks
+* Water mechanics 
+* Fire mechanics
+* swimming/acrobatics
 * Calendar
 * Sync overworld
 * True-ish NPCs
