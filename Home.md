@@ -10,9 +10,10 @@ In the future, I would like to include npcs, party combat, and town building ele
 Next stable release: 0.07-a
 
 '/' - in progress | '|' - finished | '-' - not started
-Will Include: 
+
+Will Include:
 * 2 handed weapons                               |
-* Item durability                                -
+* Item durability                                /
 * Overworld creatures (predators)                -
 * Add metals to world                            -
 * Campfire/Furnace                               -
