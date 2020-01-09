@@ -11,6 +11,7 @@ Next stable release: 0.07-a
 
 '/' - in progress | '|' - finished | '-' - not started
 Will Include: 
+* 2 handed weapons                               |
 * Item durability                                -
 * Overworld creatures (predators)                -
 * Add metals to world                            -
